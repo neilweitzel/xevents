@@ -23,6 +23,14 @@
       "not_before": 1790180508,
       "not_after": 1797956568,
       "revoked": false
+    },
+    {
+      "key_id": "rc-2026-02",
+      "public_key": "1BrzZqNCryTE0_HX2uiM5ekJ7-y6EhzZ_YPIs3heuWA",
+      "profiles": ["counts-rc-v1"],
+      "not_before": 1797292800,
+      "not_after": 1805068800,
+      "revoked": false
     }
   ]
 }
