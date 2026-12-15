@@ -1,4 +1,4 @@
-{"assessed_claims_floor":3650,"coverage":"recent_only","evaluated_at":"2026-12-14T10:14:37Z","file_purpose":"sector_aggregate","generated_at":"2026-12-14T10:14:35.047773Z","privacy_floor":5,"release_state":"released","schema_version":"xevents-view1-display/v4","time_basis":"retrieved_at"}
+{"assessed_claims_floor":3725,"coverage":"recent_only","evaluated_at":"2026-12-15T07:58:30Z","file_purpose":"sector_aggregate","generated_at":"2026-12-15T07:58:28.126628Z","privacy_floor":5,"release_state":"released","schema_version":"xevents-view1-display/v4","time_basis":"retrieved_at"}
 {"claim_count":null,"sector":"11","week_start":"2026-09-21"}
 {"claim_count":null,"sector":"21","week_start":"2026-09-21"}
 {"claim_count":null,"sector":"22","week_start":"2026-09-21"}
@@ -271,7 +271,7 @@
 {"claim_count":null,"sector":"72","week_start":"2026-12-14"}
 {"claim_count":null,"sector":"81","week_start":"2026-12-14"}
 {"claim_count":null,"sector":"92","week_start":"2026-12-14"}
-{"claim_count":7,"sector":"unclassified","week_start":"2026-12-14"}
+{"claim_count":46,"sector":"unclassified","week_start":"2026-12-14"}
 {"claim_count":null,"month":"2026-09","sector":"11"}
 {"claim_count":null,"month":"2026-09","sector":"21"}
 {"claim_count":null,"month":"2026-09","sector":"22"}
@@ -346,7 +346,7 @@
 {"claim_count":null,"month":"2026-12","sector":"51"}
 {"claim_count":null,"month":"2026-12","sector":"52"}
 {"claim_count":null,"month":"2026-12","sector":"53"}
-{"claim_count":null,"month":"2026-12","sector":"54"}
+{"claim_count":6,"month":"2026-12","sector":"54"}
 {"claim_count":null,"month":"2026-12","sector":"55"}
 {"claim_count":null,"month":"2026-12","sector":"56"}
 {"claim_count":null,"month":"2026-12","sector":"61"}
@@ -355,4 +355,4 @@
 {"claim_count":null,"month":"2026-12","sector":"72"}
 {"claim_count":null,"month":"2026-12","sector":"81"}
 {"claim_count":null,"month":"2026-12","sector":"92"}
-{"claim_count":316,"month":"2026-12","sector":"unclassified"}
+{"claim_count":355,"month":"2026-12","sector":"unclassified"}
